@@ -1,0 +1,7 @@
+{
+  "use-online-api": false,
+  "api-key": "eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiIyODYwMDE0OCIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc2NDc1OTg2NiwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiIiwib3BlbklkIjpudWxsLCJ1dWlkIjoiNWJiNmI5ZDgtNWQwNS00YjUzLWJlOTctYWM5NjY2NDM5ZjYxIiwiZW1haWwiOiIiLCJleHAiOjE3NjU5Njk0NjZ9.dwt6Uh-rqJ2Ry-DGXaQvu8tfORuMedO077HVdvT0x0k_mfIWhpfJXr706x38f7igFcGA9y_4f5dUhE371ofTAw",
+  "api-endpoint": "https://api.mineru.ai/v2/pdf2md",
+  "ocr-language": "ch",
+  "timeout": 600
+}

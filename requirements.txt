@@ -1,0 +1,36 @@
+faiss-cpu
+markdown
+numpy
+pandas
+python-dotenv
+requests
+tqdm
+
+# PDF & image handling
+markitdown
+pillow
+PyMuPDF
+
+# PaddleOCR for image text extraction
+paddlepaddle
+paddleocr
+# Note: For GPU support, use paddlepaddle-gpu instead of paddlepaddle
+# On Windows you may need to install a specific wheel from PaddlePaddle docs
+
+# RAG stack
+sentence-transformers
+
+# Online API support (OpenAI-compatible)
+openai
+
+# Local model support (for Qwen3 local deployment)
+transformers
+torch
+accelerate
+# bitsandbytes  # For 4-bit/8-bit quantization (optional)
+
+# Web framework
+flask
+werkzeug
+
+
